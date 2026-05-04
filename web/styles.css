@@ -1,0 +1,79 @@
+:root {
+  --primary: #007bff;
+  --bg: #121212;
+  --text: #ffffff;
+  --card-bg: #1e1e1e;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.main-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.hero {
+  padding: 4rem 0;
+  border-bottom: 1px solid #333;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #333;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary);
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+/* 2. The List: Removes bullets and lays items out horizontally */
+nav ul {
+  display: flex;
+  list-style: none; /* Removes the dots/bullets you see in the screenshot */
+  margin: 0;
+  padding: 0;
+  gap: 2rem; /* Adds professional spacing between 'Home' and 'About' */
+}
+
+/* 3. Link Styling: Removes the default blue underline */
+nav a {
+  text-decoration: none;
+  color: #ffffff; /* Matches your dark theme */
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+nav a:hover {
+  opacity: 0.7; /* Subtle feedback when hovering */
+}
+
+/* 4. Logo Specifics */
+.logo a {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
